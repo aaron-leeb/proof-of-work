@@ -1,0 +1,12 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "127.0.0.1:5000:5000"
+    environment:
+      DATABASE_URL: sqlite:////data/proof-of-work.db
+    volumes:
+      - dashboard_data:/data
+
+volumes:
+  dashboard_data:
